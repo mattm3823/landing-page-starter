@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landing Page — v0.2</title>
+  <meta name="description" content="Clean, fast, mobile-first landing page template.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header container">
+    <div class="brand">
+      <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.5 7.1L23 9l-5.5 5.3L18 22l-6-3.3L6 22l.5-7.7L1 9l7.5--.9z"/></svg>
+      <span>Brand</span>
+    </div>
+    <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <main id="main">
+    <section class="hero container reveal">
+      <div class="hero-copy">
+        <h1>Launch faster. Look sharper.</h1>
+        <p>Minimal, performant template to ship your first landing page in hours, not weeks.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#pricing">Get Started</a>
+          <a class="btn ghost" href="#features">See Features</a>
+        </div>
+        <p class="tiny muted">No frameworks required. Just HTML / CSS / JS.</p>
+      </div>
+      <div class="hero-art"></div>
+    </section>
+
+    <section id="social-proof" class="container reveal">
+      <p class="kpi"><strong>2.1s</strong> FCP • <strong>100</strong> a11y • <strong>&lt;20KB</strong> CSS</p>
+    </section>
+
+    <section id="features" class="features container reveal">
+      <h2>Features</h2>
+      <div class="grid">
+        <article><h3>Mobile-first</h3><p>Responsive layout that looks good on every device.</p></article>
+        <article><h3>Dark mode</h3><p>System-respecting theme with a one-click toggle.</p></article>
+        <article><h3>Snappy UX</h3><p>No dependencies by default; optional enhancements only.</p></article>
+        <article><h3>SEO Basics</h3><p>Clean metadata and semantic HTML out of the box.</p></article>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing container reveal">
+      <h2>Pricing</h2>
+      <div class="cards">
+        <article class="card"><h3>Starter</h3><p class="price">$0</p><ul><li>One page</li><li>Email CTA</li><li>Dark mode</li></ul><a class="btn primary" href="#">Choose</a></article>
+        <article class="card highlight" aria-label="Recommended"><h3>Pro</h3><p class="price">$29</p><ul><li>Multi-section</li><li>Analytics ready</li><li>Priority support</li></ul><a class="btn primary" href="#">Choose</a></article>
+        <article class="card"><h3>Enterprise</h3><p class="price">Custom</p><ul><li>Custom design</li><li>Integration support</li><li>SLA</li></ul><a class="btn primary" href="#">Talk to us</a></article>
+      </div>
+    </section>
+
+    <section id="faq" class="faq container reveal">
+      <h2>FAQ</h2>
+      <details><summary>How do I deploy?</summary><p>Use GitHub Pages (Settings → Pages → Deploy from branch) or any static host.</p></details>
+      <details><summary>Can I use Tailwind?</summary><p>Yes. Start with this template, then add Tailwind CLI when you want utilities.</p></details>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> Brand. All rights reserved.</p>
+    <a href="#" class="tiny">Privacy</a>
+  </footer>
+</body>
+</html>
