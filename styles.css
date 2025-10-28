@@ -1,18 +1,59 @@
-/* Tokens */
-:root{--bg:#0b1220;--bg-elev:#0f172a;--text:#e5e7eb;--muted:#94a3b8;--accent:#22c55e;--accent-2:#06b6d4;--card:#0f172a;--border:#1f2a44;--shadow:0 10px 20px rgba(0,0,0,.25)}
-@media (prefers-color-scheme: light){:root{--bg:#fff;--bg-elev:#f8fafc;--text:#0f172a;--muted:#475569;--card:#fff;--border:#e2e8f0}}
-[data-theme="light"]{--bg:#fff;--bg-elev:#f8fafc;--text:#0f172a;--muted:#475569;--card:#fff;--border:#e2e8f0}
-*{box-sizing:border-box}html,body{margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
-.container{max-width:1080px;margin:0 auto;padding:clamp(16px,2vw,24px)}
-.skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}.skip-link:focus{position:static;width:auto;height:auto;padding:8px;background:var(--accent);color:#000}
-.site-header{display:flex;align-items:center;gap:16px}.brand{display:flex;align-items:center;gap:10px;font-weight:700}.nav{margin-left:auto}.nav-toggle{display:none}.nav-menu{display:flex;gap:18px;list-style:none;margin:0;padding:0}.nav-menu a{color:var(--text);text-decoration:none}.theme-toggle{margin-left:12px}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:28px;padding-top:32px}.hero-copy h1{font-size:clamp(28px,4vw,48px);line-height:1.1;margin:0 0 12px}.hero-copy p{color:var(--muted);margin:0 0 16px}.cta-row{display:flex;gap:12px;margin:18px 0}.btn{display:inline-block;border:1px solid var(--border);padding:10px 16px;border-radius:10px;text-decoration:none}.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#001b12;border:none;box-shadow:var(--shadow)}.btn.ghost{background:transparent;color:var(--text)}.tiny{font-size:12px}.muted{color:var(--muted)}
-.hero-art{height:280px;border-radius:16px;background:radial-gradient(120px 120px at 20% 30%, rgba(34,197,94,.25), transparent),radial-gradient(160px 160px at 80% 60%, rgba(6,182,212,.25), transparent),linear-gradient(180deg, var(--bg-elev), transparent);border:1px solid var(--border);box-shadow:var(--shadow)}
-.kpi{background:var(--bg-elev);border:1px solid var(--border);padding:12px 16px;border-radius:12px;text-align:center}
-.features .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.features article{background:var(--bg-elev);border:1px solid var(--border);padding:16px;border-radius:12px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}.card .price{font-size:32px;margin:6px 0 10px}.card ul{margin:0 0 14px 16px}.card.highlight{outline:2px solid var(--accent)}
-.faq details{background:var(--bg-elev);border:1px solid var(--border);padding:12px 16px;border-radius:12px;margin:10px 0}
-.site-footer{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid var(--border);margin-top:28px;padding-top:18px}
-.reveal{opacity:0;transform:translateY(10px);transition:opacity .4s ease, transform .4s ease}.reveal.show{opacity:1;transform:none}
-@media (max-width:900px){.hero{grid-template-columns:1fr}.features .grid{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}.nav-toggle{display:inline-block}.nav-menu{display:none}.nav[aria-expanded="true"] .nav-menu{display:flex;flex-direction:column;gap:8px;margin-top:8px}}
+/* --- Reset & Base --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0f1115;
+  color: #f2f2f2;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* --- Header --- */
+header {
+  padding: 3rem 0;
+  background: linear-gradient(90deg, #00bfa6, #0077ff);
+}
+
+h1 {
+  margin-bottom: 1rem;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+/* --- Buttons / Links --- */
+.btn {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 0.8rem 1.4rem;
+  background: #1f2937;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #0077ff;
+  transform: scale(1.07);
+  border-color: #00bfa6;
+}
+
+/* --- Section --- */
+.content {
+  padding: 4rem 2rem;
+}
+
+#outputText {
+  margin-top: 1.5rem;
+  font-weight: bold;
+  color: #00bfa6;
+}
